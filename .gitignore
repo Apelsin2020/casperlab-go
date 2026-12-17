@@ -1,0 +1,10 @@
+/dist/
+/casperlab
+/casperlab.exe
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.DS_Store
